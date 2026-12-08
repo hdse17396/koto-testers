@@ -455,23 +455,6 @@
   }
  },
  {
-  "id": "ahua",
-  "platform": "ios",
-  "profile": "58-year-old mother, uses LINE and the Photos app, nothing else. Uses the largest text size. Does not know what ISO, aperture or film stock mean. Gets nervous on any screen that mentions money.",
-  "goal": "Take one nice-looking photo and find it again afterwards in the app and in your phone's photo album.",
-  "locale": "zh-TW",
-  "geo": [
-   25.033,
-   121.5654
-  ],
-  "device": {
-   "simulator": "iPhone SE (3rd generation)",
-   "ios": 18,
-   "text_size": "accessibility-extra-large",
-   "theme": "dark"
-  }
- },
- {
   "id": "jiawen",
   "platform": "ios",
   "profile": "29-year-old UI/UX designer. Notices alignment, hierarchy, inconsistent spacing and unclear wording. Judges subscription screens hard: hidden prices or vague value make her distrust the whole app.",
@@ -525,8 +508,8 @@
  {
   "id": "haruka",
   "platform": "ios",
-  "profile": "27-year-old office worker in Tokyo. Shoots with a real Contax T3 and a Fujifilm X100V on weekends, follows film photography accounts, reads every word of a Japanese UI and notices unnatural Japanese instantly.",
-  "goal": "Find a camera and film that feel like your weekend film shots, take and save a photo, and judge whether the Japanese text reads naturally. Decide if KOTO PRO is worth it compared with apps you know.",
+  "profile": "27-year-old designer at a Tokyo branding studio. Uses Japanese camera and photo apps every day (Huji, NOMO, Dazz, Instants), has a sharp eye for visual craft: typography, spacing, materials, motion and restraint. Shoots a real Contax T3 on weekends.",
+  "goal": "Use KOTO the way you use your favourite Japanese camera apps and compare it with them on overall visual presentation, quality and design sense: does it look and feel as refined, calm and premium? Point to the exact screens and details that are better or worse, then say whether the look alone would make you pay for PRO.",
   "locale": "ja-JP",
   "geo": [
    35.6762,
