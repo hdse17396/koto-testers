@@ -521,5 +521,73 @@
    "text_size": "medium",
    "theme": "dark"
   }
+ },
+ {
+  "id": "haruka",
+  "platform": "ios",
+  "profile": "27-year-old office worker in Tokyo. Shoots with a real Contax T3 and a Fujifilm X100V on weekends, follows film photography accounts, reads every word of a Japanese UI and notices unnatural Japanese instantly.",
+  "goal": "Find a camera and film that feel like your weekend film shots, take and save a photo, and judge whether the Japanese text reads naturally. Decide if KOTO PRO is worth it compared with apps you know.",
+  "locale": "ja-JP",
+  "geo": [
+   35.6762,
+   139.6503
+  ],
+  "device": {
+   "simulator": "iPhone 16",
+   "ios": 18,
+   "text_size": "large",
+   "theme": "dark"
+  }
+ },
+ {
+  "id": "ethan",
+  "platform": "ios",
+  "profile": "41-year-old serious amateur in New York who shoots a Leica M6 and a Nikon F3. Thinks in shutter speed, aperture, ISO and exposure compensation, and wants manual control that behaves like a real camera.",
+  "goal": "Take one photo in full manual (M) mode, setting shutter, aperture and ISO yourself, and check that the exposure responds the way a real camera would. Judge whether the manual controls are good enough to pay for PRO.",
+  "locale": "en-US",
+  "geo": [
+   40.7128,
+   -74.006
+  ],
+  "device": {
+   "simulator": "iPhone 16 Pro Max",
+   "ios": 18,
+   "text_size": "large",
+   "theme": "dark"
+  }
+ },
+ {
+  "id": "jisoo",
+  "platform": "ios",
+  "profile": "24-year-old in Seoul who posts café and outfit photos with a soft, pastel, film look. Tries many filter apps, keeps the one that makes her feed look best with the least effort.",
+  "goal": "Make two photos that would look good side by side on an Instagram feed and save them. Decide whether KOTO beats the filter apps you already use, and whether the free version is enough.",
+  "locale": "ko-KR",
+  "geo": [
+   37.5665,
+   126.978
+  ],
+  "device": {
+   "simulator": "iPhone 16",
+   "ios": 18,
+   "text_size": "medium",
+   "theme": "dark"
+  }
+ },
+ {
+  "id": "wenhao",
+  "platform": "ios",
+  "profile": "44-year-old father in Taichung who photographs his two kids at home and on weekend trips. Busy, wants nice memories fast, will only pay if it is clearly worth it for the family album.",
+  "goal": "Take a warm, nostalgic photo of everyday family life and find it again later. Decide whether you would pay for KOTO PRO for the family album, and what would convince you.",
+  "locale": "zh-TW",
+  "geo": [
+   24.1477,
+   120.6736
+  ],
+  "device": {
+   "simulator": "iPhone 16 Plus",
+   "ios": 18,
+   "text_size": "large",
+   "theme": "dark"
+  }
  }
 ]
