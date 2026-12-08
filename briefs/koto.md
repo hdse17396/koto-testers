@@ -29,6 +29,20 @@ Nobody has paid for KOTO PRO yet. Besides your goal, pay close attention to:
 3. Locked items (cameras, films, frames, video cameras, instant develop,
    watermark): could you tell they were locked BEFORE you tried them?
 
+## New in this build: the shooting screen
+The shooting screen was redesigned to work like a real camera. Please also judge it:
+- Top: camera name + film (tap to change), frame counter, front/back lens, gallery.
+- Right edge: a thin rail (camera / film / frame drawer, import, 寫真館, camera guide, settings).
+- Panel under the viewfinder: histogram, ISO, aperture, shutter speed and an exposure scale.
+  Tap it for 拍攝設定; drag it sideways for exposure compensation; double-tap to reset.
+- Row of settings: white balance / film filters, AF, metering, drive (bracketing), flash, timer.
+- Bottom corners: shutter-speed dial (left) and aperture dial (right); tap one to open a big dial
+  and turn it. P / A / S / M sit on an arc under the shutter. Holding the shutter locks exposure (AE-L).
+- Fully automatic cameras (compacts, instants) show AUTO and stay in P.
+Try at least: change camera and film from the drawer, switch P/A/S/M, turn a dial, shoot one photo.
+Add to findings.json: `"shooting_screen": {"understood_in_seconds": 20, "found_film_change": true,
+"used_dials": true, "felt_like_a_real_camera": "yes|partly|no", "most_confusing": "...", "best_detail": "..."}`
+
 ## Report language
 Write report.md, the persona's opinion and every improvement in Traditional
 Chinese (繁體中文). Keep JSON keys in English.
